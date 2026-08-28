@@ -1,0 +1,31 @@
+p{color: aquamarine;}
+
+*{color: pink;
+font-size: 14px;
+font-family: cursive;}
+#esther{font-size: 50px;}
+#b{font-size: 30px;}
+p{color: rgb(18, 34, 49);}
+
+#lists{
+    background-color: #1473e6;
+    background-image: url(../bizpic.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#contact{
+    border: 2px solid black;
+    border-radius: 20px;
+    border-left: rgb(230, 216, 20);
+    border-right: rgb(48, 230, 20);
+    border-top: rgba(red, green, blue, alpha);
+    border-bottom: rgb(230, 20, 38);
+    border-style: dotted;
+}
+#w{
+    display: block;
+}
+

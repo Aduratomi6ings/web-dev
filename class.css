@@ -1,0 +1,18 @@
+.box1{
+    width: 200px;
+    height: 200px; 
+    background-color: red;
+    border: 2px dotted;
+    position: relative;
+    top: 20px;
+}
+.box2{
+    width: 400px;
+    height: 200px;
+    border: 2px;
+    border-radius: 5px;
+    background-color: black;
+    position: sticky;
+    top: 40px;
+    left: 20px;
+}

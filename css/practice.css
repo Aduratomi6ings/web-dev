@@ -1,0 +1,160 @@
+*{ margin: 0;
+    box-sizing: border-box;}
+    
+    .general-div{
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    display: inline-block;
+    margin-left: 20px;
+    border-radius: 5px;
+    
+ }
+ #div-one{
+    background-image:linear-gradient(to top right, green, yellow);
+}
+ #div-two{
+    background-image:radial-gradient(pink, purple);
+}
+ #div-three{
+    background-image:conic-gradient(hsl(192, 100%, 50%), orange);
+}
+ #div-one:hover{
+    background-image:linear-gradient(to top right, red, violet);
+}
+
+.aj::after{content: "state"; 
+}
+.aj:hover::after{
+    content: "south west";
+    color: cadetblue;
+}
+
+#div-two{
+    box-shadow: -100px 100px 10px #000;
+}
+
+#div-three{
+    transform: translate(100px, 150px);
+}
+
+#div-one{
+    transform: rotate(-30deg);
+}
+
+#div-three{
+    transform: scale(1, 2);
+}
+
+#div-two{
+    transform: skew(30deg, 100deg);
+}
+
+.bi{
+    width: 300px;
+    height: 300px;
+    background-color: green;
+    transition: width 5s, height 53ws;
+    transition-timing-function: ease-in;
+}
+
+#bb:hover{
+    width: 400px;
+    height: 400px;
+}
+
+.y{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    animation: bgcolor 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    
+ }
+
+ .y:hover{
+    animation-play-state: paused
+
+ }
+
+ @keyframes bgcolor{
+    0%{background-color: blue;}
+    20%{background-color: purple;}
+    40%{background-color: green}
+    60%{background-color: orange}
+    80%{background-color: pink}
+    100%{background-color: red}
+    
+ }
+
+
+ #x{
+    background-color: green;
+    color: brown;
+    font-size: 50px;
+    font-weight: 400;
+    height: 200px;
+    width: 700px;
+    padding:100px 20px 20px 20px;
+    animation: textcolor, bgcolor 2s;
+    animation-fill-mode: forwards;
+
+ }
+ @keyframes textcolor{
+    from{
+        color:brown;
+    }to {color:white;}
+ }
+
+ #g {
+    font-size: 50px;
+ }
+
+ #g::after {
+    content: "G";
+ }
+
+ img{
+    filter: contrast(10%) brightness(50%) grayscale(50%)
+ }
+
+
+ /* h1{
+    color: #fb9129;
+    font-size: 100px;
+    margin-left: 80px;
+ }
+
+ h1 span{
+    color: black;
+ }
+
+ #b{
+    font-size: 21px;
+    margin-left: 80px;
+ }
+
+ button{
+    padding: 20px;
+    border-radius: 7px;
+    margin-top: 40px;
+    margin-left: 15px;
+    border: none;
+    font-size: 15px;
+ }
+
+ #c{
+    background-color: #0a0e27;
+    color: white;
+    margin-left: 80px;
+ }
+
+ img{
+    width: 50%;
+ } */
+
+ /* section{
+    display: flex;
+    flex-wrap: wrap;
+ } */

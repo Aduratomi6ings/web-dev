@@ -1,0 +1,750 @@
+*{ margin: 0;
+    box-sizing: border-box;
+    padding:0;
+}
+header{
+    background-color: #6ecea1;
+   
+    display: inline-block;
+width: 100%;
+padding-top: 10px;
+padding-bottom: 10px;
+position: absolute;
+z-index: 999;
+}
+header img{
+    display: inline-block;
+    margin-right: 240px;
+    margin-left: 50px;
+    padding: 0;
+    position: relative;  
+}
+header nav {
+    display: inline-block;
+    padding-bottom: 10px;
+}
+a{
+    text-decoration: none;
+    color: white; 
+    font-size: 20px;
+   margin-right: 20px;
+   font-size: 20px;
+   font-weight: 520;
+   position: relative;
+   
+   bottom: 27px;
+}
+#navbar{
+    padding:0;
+}
+#container #image{
+    position: relative;
+    top: 0%;
+    z-index: 1;
+}
+
+#container{
+    position: relative;
+}
+
+#image img{
+    background-color: aqua;
+    width: 100%;
+    height: auto;
+}
+#b1{
+    background-color: #1a1b32;
+    position: absolute;
+    top: 72.5%;
+    left: 12.5%;
+    font-size: 13px; 
+    padding: 13px 25px 14px; 
+    border: 1px solid white; 
+    border-radius: 4px;
+    color: #f0f0f1;
+}
+#b2{
+    background-color: #1a1b32;
+    position: absolute;
+    top: 72.5%;
+    left: 24.5%;
+    font-size: 13px;
+    padding: 14px 22px 14px;
+    border: 1px solid white;
+    border-radius: 4px;
+    color: #f0f0f1;
+}
+.general{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        padding-left: 50px;
+        padding-right: 50px;
+}
+.images{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.c2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.general .images .c1{
+    width: 500px;
+    height: 700px;
+    background-image: url(../our-church.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px; 
+    color: white;
+    font-size: 35px;
+    font-weight: 700;
+    padding-top: 600px;
+    padding-left: 30px;
+    
+}
+.general .images .c2 .r1{
+    width: 450px;
+    height: 330px;
+    background-image: url(../worship-team.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* object-fit: cover;*/
+    border-radius: 20px;
+    font-size: 35px;
+    font-weight: 700;
+    color: white;
+    padding-top: 250px;
+    padding-left: 30px;
+}
+.general .images .c2 .r2{
+    width: 450px;
+    height: 330px;
+    background-image: url(../children-church.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* object-fit: cover;*/
+    border-radius: 20px; 
+    font-size: 35px;
+    font-weight: 700;
+    color: white;
+    padding-top: 250px;
+    padding-left: 30px;
+
+}
+.general .text h1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+.belong{
+    display: flex;
+    flex-direction:column;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+.belong .belongtext h2{
+    font-size: 30px;
+    padding-left: 130px;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+.belong .belongimages{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-left: 145px;
+    padding-right: 150px;
+}
+.belong .belongimages .young{
+    height: 350px;
+    width: 300px;
+    background-image: url(../Us.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px; 
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    padding-top: 250px;
+    padding-left: 30px;
+}
+.belong .belongimages .women{
+    height: 350px;
+    width: 300px;
+    background-image: url(../our-women.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px; 
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    padding-top: 290px;
+    padding-left: 30px;
+}
+.belong .belongimages .men{
+    height: 350px;
+    width: 300px;
+    background-image: url(../one-church.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px; 
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    padding-top: 290px;
+    padding-left: 30px;
+}
+
+.resources{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.resources h3{
+    font-size: 30px;
+    padding-left: 130px;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+.citygate{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 140px;
+    padding-right: 75px;
+
+}
+#breakfast{
+    background-image: url(../1-2.png);
+    background-color: yellow;
+    color: white;
+    height: 350px;
+    width: 300px;
+    border-radius: 20px;
+    padding-top: 200px;
+    font-size: 30px;
+    font-weight: 700;
+    padding-left: 20px;
+
+}
+
+#city img{
+    height: 190px;
+    width: 350px;
+    object-fit: cover;
+    object-position: 90% 5%;
+    margin-left: 60px;
+}
+#white{
+    height: 350px;
+    width: 350px;
+
+}
+#white img{
+    width: 100%;
+    height: auto;
+    margin-left: 25px;
+}
+/* #breakfast span{
+    padding-top: 200px;
+    font-size: 35px;
+    color: white;
+    font-weight: 700;
+} */
+/* .capstone{
+    display: flex; 
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+/* .walls{
+    display: flex;
+    flex-wrap: wrap; */
+
+
+/* .without h4{
+    font-size: 30px;
+    padding-left: 130px;
+    margin-top: 80px;
+    margin-bottom: 40px;
+
+}
+
+.community{
+    height: 400px;
+    width: 600px;
+    background-color: #fff;
+    box-shadow:10px 10px #000;
+} 
+
+.community p{
+    margin-bottom: 25px;
+    font-size: 20px;
+    margin-left: 30px;
+    
+}
+
+.kingdom{
+    display: flex;
+    flex-wrap: wrap;
+} */ */
+.capstone{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    overflow: hidden;
+    justify-content: center;
+}
+.capstone .textandimg .building img{
+    position: relative;
+    z-index: 2;
+}
+.capstone .textandimg{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow: hidden;
+    justify-content: center;
+    padding-right: 100px;
+}
+.capstone .thecapstone{
+    background-color: #fff;
+    height: 400px;
+    width: 600px;
+    overflow: hidden;
+    box-shadow: -2px -2px 10px black;
+    padding-left: 30px;
+    position: relative;
+    z-index: 10;
+    left: 80px;
+    top: 70px;
+}
+#paragraph1{
+    font-size: 20px;
+    margin-top: 20px;
+}
+#paragraph2{
+    font-size: 20px;
+    margin-top: 20px;
+}
+#paragraph3{
+    font-size: 20px;
+    margin-top: 20px;
+}
+#paragraph4{
+    font-size: 20px;
+    margin-top: 20px;
+}
+#readmore{
+    font-size: 20px;
+    margin-top: 20px;
+    color: #30b878;
+}
+.capstone .aboutthecapstone h3{
+    font-size: 30px;
+    padding-left: 130px;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+.social{
+    display: flex;
+    flex-wrap: wrap;
+    height: 520px;
+}
+
+.media h4{
+    font-size: 30px;
+    padding-left: 110px;
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+.book{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding-left: 125px;
+    padding-right: 70px;
+}
+.facebook{
+    width: 315px;
+    height: 305px;
+
+}
+.facebook img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    
+}
+
+.insta{
+    width: 315px;
+    height: 305px;
+}
+
+.insta img{
+    width: 100%;
+    height: auto;
+    margin-left: 75px;
+    border-radius: 20px;
+}
+
+.tweet{
+    width: 315px;
+    height: 305px;
+}
+
+.tweet img{
+    width: 100%;
+    height: auto;
+    margin-left: 150px;
+    border-radius: 20px;
+}
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    /* justify-content: space-evenly; */
+    background-color: #363636;
+    height: 550px;
+    padding-top: 35px;
+}
+
+.latest{
+    margin-left: 200px;
+    
+}
+footer div li{
+    list-style: none;
+    color: #0f894f;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 15px;
+}
+footer .latest p{
+    font-weight: 900;
+    font-size: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    text-align: center;
+    color: white;
+}
+footer .chat #chatwithus{
+    font-size: 20px;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    color: white;
+}
+.copyright{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    overflow: hidden;
+    justify-content: space-between;
+    margin-left: 200px;
+    text-align: center; 
+}
+
+.chat #phone{
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.chat #phone span{
+    font-size: 16px;
+}
+.chat #email{
+    color: white;
+    font-size: 18px;
+    margin-bottom: 50px;
+    /* margin-top: 70px; */
+}
+.chat #email span{
+    color: green;
+    font-size: 18px;
+}
+
+#button1{
+    background-color: #2db742;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding-bottom: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-weight: 900;
+}
+
+#button2{
+    background-color: #00d084;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 30px;
+    padding: 22px 28px;
+    margin-right: 100px; 
+}
+
+.copy{
+    color: white;
+    font-size: 18px;
+    padding-bottom: 75px;
+}
+#whatsapp{
+    font-size: 45px;
+    margin-right: 45px;
+    color: white;
+}
+
+/* @media only screen and (min-width: 320px) 
+and (max-width: 480px) { 
+    #capstone-logo{display: block;  
+}  */
+/* header{
+    padding-top: 0;
+    padding-bottom: 1px;
+} */
+/* header #capstone-logo{
+    width: 100%;
+    height: 60px;
+} */
+/* .bi bi-list :hover{
+    display: none;
+}  */
+ /* #navbar .us{
+    display: none;
+  } */
+  /*
+  .bi bi-list .us :hover{
+    visibility: visible;
+  } */
+
+  /* #image img{
+    height: fit-content;
+  } */
+  /* #b1{
+    font-size: 7px; 
+    padding: 8px 15px 7px; 
+    border-radius: 3px;
+    margin-right: 30px;
+  } */
+  /* #b2{
+    font-size: 7px; 
+    padding: 8px 15px 7px; 
+    border-radius: 3px;
+    position: relative;
+  } */
+  /* .general{
+    width: 100%;
+  }
+  .text{
+    width: 100%;
+  }
+  .images{
+    width: 100%;
+  }
+  .images .c1{
+    width: 100%;
+  }
+ .images .c2 .r1{
+   width: 100%;
+  }
+  .images .c2 .r2{
+    width: 100%;
+  }
+  .belong{
+    width: 100%;
+  } */
+  /* .belongtext{
+    width: 100%;
+  }
+  .belongimages{
+    width: 100%;
+    display: block;
+  } */
+  /* .belongimages .young{
+
+  }
+  .belongimages .women{
+    
+  } */
+  /* .social{
+    width: 100%;
+  }
+  .media{
+    width: 100%;
+  }
+  .book{
+    padding: 0%;
+    width: 100%;
+    display: block;
+  }
+  .book .facebook{
+    width: 100%;
+    height: auto;
+  }
+  .book .facebook img{
+    width: 100px;
+    height: 80px;
+    border: none;
+    border-radius: 10px;
+  }
+  .book .insta{
+    width: 100%;
+    height: auto;
+  }
+  .book .tweet{
+    width: 100%;
+    height: auto;
+  }
+  .latest{
+    width: 100%;
+  }
+  .copyright{
+    width: 100%;
+  }
+  .copy{
+    width: 100%;
+  }
+  footer{
+    width: 100%;
+  } */
+   
+  /* @media only screen and (min-width: 375px) {
+
+    #navbar{
+        display: none;
+    }
+    #capstone-logo{
+        display: block;
+        height: 50%;
+    }
+    #cap{
+        width: 100%;
+    }
+    #image img{
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    .images{
+        width: 100%;
+    }
+    .general .images .c1{
+        font-size: 25px;
+        margin-bottom: 5px;
+    }
+    .general .images .c2{
+        width: 100%;
+    }
+    .general .images .c2 .r1{
+        font-size: 25px;
+        margin-bottom: 5px;
+    }
+    .general .images .c2 .r2{
+        font-size: 25px;
+    }
+    #b1 {
+        font-size: 10px;
+        padding: 8px 10px 9px;
+    }
+    #b2{
+        font-size: 10px;
+        padding: 9px 17px 9px;
+        left: 50%;
+    }
+    .general{
+        width: 100%;
+    }
+    .text{
+        width: 100%;
+    }
+    .general .text h1{
+        text-align: start;
+        white-space: wrap;
+        font-size: 30px;
+    }
+    .belong{
+        width: 100%;
+        height: auto;
+    }
+    .belong .belongtext{
+        width: 100%;
+        height: auto;
+    }
+    .belong .belongtext h2{
+        text-align: start;  
+    }
+    .belong .belongtext .belongimages{
+        width: 100%;
+    }
+    .belong .belongtext .belongimages .young{
+        width: 100%;
+    }
+    .belong .belongtext .belongimages .women{
+        width: 100%;
+    }
+    .belong .belongtext .belongimages .men{
+        width: 100%;
+    }
+    .resources{
+        width: 100%;
+    }
+    .resources .citygate{
+        width: 100%;
+    }
+    .resources .citygate #breakfast{
+        width: 100%;
+    }
+
+    .resources .citygate #city{
+        width: 100%;
+    }
+
+    .resources .citygate #white{
+        width: 100%;
+    }
+    .capstone{
+        width: 100%;
+    }
+    .capstone .aboutthecapstone h3
+    .social{
+        width: 100%;
+    }
+    .social .media h4{
+        margin-right: 50px;
+    }
+    .social .media .book{
+        width: 100%;
+        flex-direction: column;
+    }
+    .social .media .book .facebook{
+        width: 100%;
+    }
+    .social .media .book .facebook img{
+        display: block;
+    }
+    .social .media .book .insta{
+        width: 100%;
+    }
+    .social .media .book .insta img{
+        display: inline-block;
+    }
+} */

@@ -1,0 +1,101 @@
+/* body {
+    font-family: Arial, sans-serif;
+    background-color: burlywood;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    font-weight: lighter;
+} 
+
+label {
+    display: black;
+    margin-top: 10px;
+    font-weight: bolder;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.form-container {
+    width: 350px;
+    margin: 50px auto;
+    background: black;
+    color: white;
+    padding: 50px;
+    border-radius: 70px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0,1);
+}
+button{
+    width: 100%;
+    padding: 10px;
+}
+button:hover{
+    background-color: plum;
+    color: black;
+    border-radius: 5px;
+    margin: 10px auto;
+}
+.box1{
+    width: 400px;
+    height: 200px;
+    background-color: red;
+    position: sticky;
+    top: 20px;
+}
+.box3{
+    width: 300px;
+    height: 200px;
+} */
+
+.grid-container{
+    width: 400px;
+    height: 500px;
+    font-size: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-template-rows: repeat(3, 1fr);
+    gap: 40px;
+} 
+.grid-item-1{
+    background-color: red;
+}
+.grid-item-2{
+    background-color: brown;
+}
+.grid-item-3{
+    background-color: yellow;
+}
+.grid-item-4{
+    background-color: green;
+}
+.grid-item-5{
+    background-color: blue;
+}
+.grid-item-6{
+    background-color: purple;
+}
+.grid-item-7{
+    background-color: pink;
+}
+
+.grid-item-8{
+    background-color: pink;
+}
+.grid-item-9{
+    background-color: pink;
+}
+.grid-item-10{
+    background-color: pink;
+}
+.grid-item-11{
+    background-color: pink;
+}
+.grid-item-12{
+    background-color: pink;
+}
